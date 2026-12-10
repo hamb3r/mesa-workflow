@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_heartbeat_at": "2026-12-09T20:16:48Z",
+  "last_heartbeat_at": "2026-12-10T13:46:42Z",
   "mesa_branches": {
     "active": [
       "main",
       "staging/26.3"
     ],
     "heads": {
-      "main": "4a8bf17d03473330ade442d7aa18623b9170a551",
-      "staging/26.3": "1ac41f88981105650fbca38f98be060dc2afc1b7"
+      "main": "a2ca0acb9f3a830e9fb5d7063d753c3e8b71a8d1",
+      "staging/26.3": "ca338e247a6bba4ca32163e667901840e7cab1e9"
     }
   },
   "targets": {}
