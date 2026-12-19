@@ -12,7 +12,7 @@ Official Mesa CI pins external SDKs and headers (e.g., `DirectX-Headers`) and te
 
 <!-- STATUS:START -->
 
-_Last updated: **2026-12-18T21:43:32Z**_
+_Last updated: **2026-12-19T04:30:33Z**_
 
 ### Tracked Upstream Versions
 
@@ -26,22 +26,22 @@ _Last updated: **2026-12-18T21:43:32Z**_
 
 | Mesa Branch | HEAD | Win MSVC | MinGW GCC (UCRT64) | MinGW GCC (MINGW64) | MinGW Clang (CLANG64) | Linux GCC (WSL) | Linux Clang (WSL) | Issue |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `main` | `b4028af6` | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | — |
-| `staging/26.3` | `816903ee` | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | — |
+| `main` | `4aba0fec` | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | — |
+| `staging/26.3` | `65a01afb` | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | — |
 
 ### DirectX-Headers — `preview` (`untested`) 🟡
 
 | Mesa Branch | HEAD | Win MSVC | MinGW GCC (UCRT64) | MinGW GCC (MINGW64) | MinGW Clang (CLANG64) | Linux GCC (WSL) | Linux Clang (WSL) | Issue |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `main` | `b4028af6` | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | — |
-| `staging/26.3` | `816903ee` | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | — |
+| `main` | `4aba0fec` | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | — |
+| `staging/26.3` | `65a01afb` | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | — |
 
 ### DirectX-Headers — `main` (`untested`) 🟡
 
 | Mesa Branch | HEAD | Win MSVC | MinGW GCC (UCRT64) | MinGW GCC (MINGW64) | MinGW Clang (CLANG64) | Linux GCC (WSL) | Linux Clang (WSL) | Issue |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `main` | `b4028af6` | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | — |
-| `staging/26.3` | `816903ee` | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | — |
+| `main` | `4aba0fec` | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | — |
+| `staging/26.3` | `65a01afb` | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | — |
 
 <!-- STATUS:END -->
 
