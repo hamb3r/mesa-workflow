@@ -12,7 +12,7 @@ Official Mesa CI pins external SDKs and headers (e.g., `DirectX-Headers`) and te
 
 <!-- STATUS:START -->
 
-_Last updated: **2026-12-19T21:00:21Z**_
+_Last updated: **2026-12-20T04:15:33Z**_
 
 ### Tracked Upstream Versions
 
